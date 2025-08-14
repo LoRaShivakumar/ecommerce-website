@@ -1,0 +1,31 @@
+export const lightTheme = {
+  bodyBg: '#fcfcff',
+  navBg: 'linear-gradient(90deg, #5546FF 0%, #00D4FF 100%)',
+  navText: '#fff',
+  navHover: '#000',
+  buttonBg: '#fff',
+  buttonColor: '#5546FF',
+  buttonHoverBg: '#5546FF',
+  buttonHoverColor: '#fff',
+  cardBg: '#fff',
+  cardShadow: 'rgba(85,70,180,0.09)',
+  textColor: '#353446',
+  dropdownBg: '#fff',
+  dropdownColor: '#5546FF',
+};
+
+export const darkTheme = {
+  bodyBg: '#121212',
+  navBg: 'linear-gradient(90deg, #222244 0%, #004466 100%)',
+  navText: '#eee',
+  navHover: '#0cf',
+  buttonBg: '#333366',
+  buttonColor: '#0cf',
+  buttonHoverBg: '#0cf',
+  buttonHoverColor: '#222',
+  cardBg: '#1e1e3f',
+  cardShadow: 'rgba(0, 200, 255, 0.2)',
+  textColor: '#ddd',
+  dropdownBg: '#222244',
+  dropdownColor: '#0cf',
+};
